@@ -9473,7 +9473,7 @@ function emailOk(e) {
   const noteShort = t => { t = String(t || '').trim(); return t.length < 8 || t.split(/\s+/).filter(w => /\p{L}/u.test(w)).length < 2; };
   // notes taken down by hand (the server hides the same ones)
   const NOTE_BLOCK = ['lihwak', 'testing the functionality and and validation', 'ai slop', 'uh uh', 'this isss a aa hit', 'fufufafa'];
-  const NOTE_HIDE = new Set(['269cd466-01aa-4799-8fd2-332bbde695b7']);
+  const NOTE_HIDE = new Set(['269cd466-01aa-4799-8fd2-332bbde695b7', '7cb1429f-e7a9-41a0-8811-1780bc24e614', 'ec1b7760-f475-42fe-8dae-42d8b914c7d9']);
   const noteBlocked = n => { if (n.id && NOTE_HIDE.has(n.id)) return true; const t = [n.note, n.name, n.company, n.role].join(' ').toLowerCase(); return NOTE_BLOCK.some(w => t.includes(w)); };
   // one Tamil note on the wall, shown in English (the original was cut off at the 200-character limit)
   const NOTE_EN = [['படைப்பாற்றல், நேர்த்தியான', 'This portfolio is the finest expression of creativity, elegant design and meticulous craftsmanship. Its unique artistry and flawless creation are beautifully reflected in it.']];
